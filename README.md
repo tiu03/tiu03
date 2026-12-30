@@ -1,5 +1,16 @@
 ## Hi there 👋
+```
+$ whoami
+> Terence 🌙 nocturnal by design
 
+$ git status
+> On branch: late-night
+> ✗ sleep_quality   (open issue)
+> ✓ debugging       (in progress)
+
+$ git commit -m "sleep earlier"
+> ⚠️ merge conflict with 3AM
+```
 <!--
 **tiu03/tiu03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
